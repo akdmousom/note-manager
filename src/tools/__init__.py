@@ -3,6 +3,7 @@ from .noteMangeDef import (
     delete_note,
     update_note,
     add_new_notes,
+    load_notes
 )
 
 
@@ -11,4 +12,5 @@ __all__ = [
     "delete_note",
     "update_note",
     "add_new_notes",
+    "load_notes",
 ]

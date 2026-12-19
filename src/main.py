@@ -3,7 +3,7 @@ from tools import *
 
 def main():
 
-    notes = []
+    notes = load_notes()
 
     while True:
         print('\nNote Manager | Chose Option')
@@ -17,9 +17,11 @@ def main():
 
         match optionSelect:
             case "1":
+
                 show_all_notes(notes)
 
             case "2":
+
                 add_new_notes(notes)
 
             case "3":
